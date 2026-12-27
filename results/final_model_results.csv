@@ -1,0 +1,3 @@
+Model,Accuracy,F1 Score
+Tuned Multiclass XGBoost,0.9991235758106923,0.9951347630984477
+Binary XGBoost,1.0,1.0
