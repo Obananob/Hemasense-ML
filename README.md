@@ -123,5 +123,5 @@ Future Work
 
 ---
 
-Project: HemaSense ML
+Project: HemaSense-ML
 Focus: Machine Learning | Healthcare AI | Anaemia Classification
